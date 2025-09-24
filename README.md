@@ -1,4 +1,4 @@
-# Amazon Price Scraper
+# Product Price Scraper
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python Version](https://img.shields.io/badge/python-3.9%2B-blue.svg)
